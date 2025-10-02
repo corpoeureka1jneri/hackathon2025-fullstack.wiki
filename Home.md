@@ -19,7 +19,7 @@ Contenido
 
 Índice
 
-- Reto: [reto.md](reto.md)
+- Reto: [reto.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/reto)
 - Requisitos: [requisitos.md](requisitos.md)
 - Módulo Odoo: [modulo-odoo.md](modulo-odoo.md)
 - Componente IA: [componente-ia.md](componente-ia.md)
