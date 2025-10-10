@@ -48,7 +48,7 @@ Integración IA (20 pts)
 
 Calidad técnica (20 pts)
 
-- Estructura del módulo alineada con buenas prácticas descritas en [modulo-odoo.md](modulo-odoo.md).
+- Estructura del módulo alineada con buenas prácticas descritas en [modulo-odoo.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/modulo-odoo).
 - Código conceptual organizado y documentado a nivel esencial (comentarios y descripciones).
 - Validaciones coherentes para campos obligatorios y transiciones de estado.
 - Pruebas mínimas planificadas o ejecutadas para flujos críticos.
@@ -64,7 +64,7 @@ Creatividad extra (10 pts)
 
 - Mejoras de UX/UI que simplifiquen triage o edición rápida.
 - Métricas o panel resumido de estado/prioridad.
-- API opcional alineada con [api.md](api.md) y visible en la demo.
+- API opcional alineada con [api.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/api) y visible en la demo.
 - Internacionalización básica o explicabilidad adicional de la IA.
 
 Evidencias esperadas en la demo
@@ -73,12 +73,12 @@ Evidencias esperadas en la demo
 - Ejecución del componente de IA y muestra del resultado con explicación breve.
 - Cambio de estado mediante acción o botón y reflejo en las vistas.
 - Si aplica, presentación de API y respuesta conceptual alineada a contratos.
-- Uso del dataset mínimo indicado en [dataset.md](dataset.md) para validar casos.
+- Uso del dataset mínimo indicado en [dataset.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/dataset) para validar casos.
 
 Metodología de evaluación
 
 - Observación directa de la demo siguiendo los rubros y pesos definidos.
-- Verificación contra el checklist de [requisitos.md](requisitos.md) y criterios de [criterios-evaluacion.md](criterios-evaluacion.md).
+- Verificación contra el checklist de [requisitos.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/requisitos) y criterios de [criterios-evaluacion.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/criterios-evaluacion).
 - Asignación de puntajes por rubro en base a objetivos cumplidos y calidad percibida.
 - Se privilegia claridad, coherencia y funcionalidad demostrable sobre complejidad.
 
@@ -90,19 +90,19 @@ Reglas de desempate
 
 Navegación
 
-- Inicio: [Home.md](Home.md)
-- Reto: [reto.md](reto.md)
-- Requisitos: [requisitos.md](requisitos.md)
-- Módulo Odoo: [modulo-odoo.md](modulo-odoo.md)
-- Componente IA: [componente-ia.md](componente-ia.md)
-- API: [api.md](api.md)
-- Cronograma: [cronograma.md](cronograma.md)
-- Evaluación: [evaluacion.md](evaluacion.md)
-- Criterios de evaluación: [criterios-evaluacion.md](criterios-evaluacion.md)
-- Guía de demo: [guia-demo.md](guia-demo.md)
-- Guía de instalación: [guia-instalacion.md](guia-instalacion.md)
-- Dataset: [dataset.md](dataset.md)
-- Estructura de repositorio: [estructura-repositorio.md](estructura-repositorio.md)
-- Entrega: [entrega.md](entrega.md)
-- Preguntas frecuentes: [faq.md](faq.md)
-- Recursos: [recursos.md](recursos.md)
+- Inicio: [Home.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/Home)
+- Reto: [reto.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/reto)
+- Requisitos: [requisitos.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/requisitos)
+- Módulo Odoo: [modulo-odoo.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/modulo-odoo)
+- Componente IA: [componente-ia.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/componente-ia)
+- API: [api.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/api)
+- Cronograma: [cronograma.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/cronograma)
+- Evaluación: [evaluacion.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/evaluacion)
+- Criterios de evaluación: [criterios-evaluacion.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/criterios-evaluacion)
+- Guía de demo: [guia-demo.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/guia-demo)
+- Guía de instalación: [guia-instalacion.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/guia-instalacion)
+- Dataset: [dataset.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/dataset)
+- Estructura de repositorio: [estructura-repositorio.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/estructura-repositorio)
+- Entrega: [entrega.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/entrega)
+- Preguntas frecuentes: [faq.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/faq)
+- Recursos: [recursos.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/recursos)

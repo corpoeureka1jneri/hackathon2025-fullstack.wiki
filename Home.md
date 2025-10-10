@@ -37,14 +37,14 @@ Contenido
 
 Cómo empezar
 
-1. Lee el [reto.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/reto.md) para entender objetivos y alcance.
-2. Revisa los [requisitos.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/requisitos.md) y confirma los criterios de aceptación.
-3. Prepara tu entorno siguiendo la [guia-instalacion.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/guia-instalacion.md).
-4. Importa o genera el dataset de ejemplo descrito en [dataset.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/dataset.md).
-5. Diseña la estructura del módulo conforme a [estructura-repositorio.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/estructura-repositorio.md) y [modulo-odoo.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/modulo-odoo.md).
-6. Implementa la integración de IA según [componente-ia.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/componente-ia.md). Si expones API, consulta [api.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/api.md).
-7. Verifica el cumplimiento con [criterios-evaluacion.md](criterios-evaluacion.md) y prepara tu pitch con [guia-demo.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/guia-demo.md).
-8. Antes de entregar, revisa [entrega.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/entrega.md) y resuelve dudas en [faq.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/faq.md).
+1. Lee el [reto.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/reto) para entender objetivos y alcance.
+2. Revisa los [requisitos.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/requisitos) y confirma los criterios de aceptación.
+3. Prepara tu entorno siguiendo la [guia-instalacion.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/guia-instalacion).
+4. Importa o genera el dataset de ejemplo descrito en [dataset.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/dataset).
+5. Diseña la estructura del módulo conforme a [estructura-repositorio.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/estructura-repositorio) y [modulo-odoo.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/modulo-odoo).
+6. Implementa la integración de IA según [componente-ia.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/componente-ia). Si expones API, consulta [api.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/api).
+7. Verifica el cumplimiento con [criterios-evaluacion.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/criterios-evaluacion) y prepara tu pitch con [guia-demo.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/guia-demo).
+8. Antes de entregar, revisa [entrega.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/entrega) y resuelve dudas en [faq.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/faq).
 
 Requisitos mínimos
 
@@ -72,19 +72,19 @@ Evaluación
 
 Navegación
 
-- Inicio: [Home.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/Home.md)
-- Reto: [reto.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/reto.md)
-- Requisitos: [requisitos.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/requisitos.md)
-- Módulo Odoo: [modulo-odoo.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/modulo-odoo.md)
-- Componente IA: [componente-ia.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/componente-ia.md)
-- API: [api.md](api.md)
-- Cronograma: [cronograma.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/cronograma.md)
-- Evaluación: [evaluacion.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/evaluacion.md)
-- Criterios de evaluación: [criterios-evaluacion.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/criterios-evaluacion.md)
-- Guía de demo: [guia-demo.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/guia-demo.md)
-- Guía de instalación: [guia-instalacion.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/guia-instalacion.md)
-- Dataset: [dataset.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/dataset.md)
-- Estructura de repositorio: [estructura-repositorio.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/estructura-repositorio.md)
-- Entrega: [entrega.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/entrega.md)
-- Preguntas frecuentes: [faq.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/faq.md)
-- Recursos: [recursos.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/recursos.md)
+- Inicio: [Home.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/Home)
+- Reto: [reto.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/reto)
+- Requisitos: [requisitos.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/requisitos)
+- Módulo Odoo: [modulo-odoo.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/modulo-odoo)
+- Componente IA: [componente-ia.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/componente-ia)
+- API: [api.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/api)
+- Cronograma: [cronograma.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/cronograma)
+- Evaluación: [evaluacion.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/evaluacion)
+- Criterios de evaluación: [criterios-evaluacion.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/criterios-evaluacion)
+- Guía de demo: [guia-demo.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/guia-demo)
+- Guía de instalación: [guia-instalacion.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/guia-instalacion)
+- Dataset: [dataset.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/dataset)
+- Estructura de repositorio: [estructura-repositorio.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/estructura-repositorio)
+- Entrega: [entrega.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/entrega)
+- Preguntas frecuentes: [faq.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/faq)
+- Recursos: [recursos.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/recursos)
