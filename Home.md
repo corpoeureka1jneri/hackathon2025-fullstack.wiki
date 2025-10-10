@@ -13,7 +13,6 @@ Contenido
 - Índice
 - Cómo empezar
 - Requisitos mínimos
-- Cronograma
 - Evaluación
 - Navegación
 
