@@ -18,16 +18,14 @@ Rúbrica general y ponderaciones
 - Funcionalidad básica — 30 pts
   - Módulo instalable y operativo para registrar y listar tickets.
   - Vistas de lista y formulario con filtros funcionales.
-- Integración IA — 20 pts
+- Integración IA — 30 pts
   - Algoritmo funcionando (clasificador de prioridad o recomendador) integrado al flujo.
   - Claridad de cuándo y cómo se aplica, y explicación breve del resultado.
 - Calidad técnica — 20 pts
   - Estructura del módulo ordenada, legible y documentada de forma esencial.
   - Reglas y validaciones coherentes; presencia de pruebas mínimas.
-- Presentación y demo — 20 pts
-  - Historia clara de problema-solución, demo fluida y control del tiempo.
-  - Capacidad para responder preguntas y mostrar decisiones de diseño.
-- Creatividad extra — 10 pts
+
+- Creatividad extra — 20 pts
   - Mejoras de UX/UI, métricas, API opcional, u otras extensiones relevantes.
 
 Objetivos por rubro
@@ -39,7 +37,7 @@ Funcionalidad básica (30 pts)
 - Vistas de lista y formulario que permitan operar con filtros por estado y prioridad.
 - Acción o botón para cambio de estado en el flujo básico.
 
-Integración IA (20 pts)
+Integración IA (30 pts)
 
 - Componente de IA implementado (clasificador de prioridad o recomendador de asignatario).
 - Activación clara: al crear/editar ticket o mediante un control explícito.
@@ -53,14 +51,8 @@ Calidad técnica (20 pts)
 - Validaciones coherentes para campos obligatorios y transiciones de estado.
 - Pruebas mínimas planificadas o ejecutadas para flujos críticos.
 
-Presentación y demo (20 pts)
 
-- Narrativa concisa: qué problema se abordó, cómo y por qué así.
-- Recorrido de extremo a extremo sin interrupciones innecesarias.
-- Manejo del tiempo (5 a 7 minutos) y soporte visual mínimo.
-- Respuestas claras a preguntas del jurado.
-
-Creatividad extra (10 pts)
+Creatividad extra (20 pts)
 
 - Mejoras de UX/UI que simplifiquen triage o edición rápida.
 - Métricas o panel resumido de estado/prioridad.
@@ -78,7 +70,7 @@ Evidencias esperadas en la demo
 Metodología de evaluación
 
 - Observación directa de la demo siguiendo los rubros y pesos definidos.
-- Verificación contra el checklist de [requisitos.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/requisitos) y criterios de [criterios-evaluacion.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/criterios-evaluacion).
+- Verificación contra el checklist de [requisitos.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/requisitos).
 - Asignación de puntajes por rubro en base a objetivos cumplidos y calidad percibida.
 - Se privilegia claridad, coherencia y funcionalidad demostrable sobre complejidad.
 
@@ -96,13 +88,13 @@ Navegación
 - Módulo Odoo: [modulo-odoo.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/modulo-odoo)
 - Componente IA: [componente-ia.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/componente-ia)
 - API: [api.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/api)
-- Cronograma: [cronograma.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/cronograma)
+
 - Evaluación: [evaluacion.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/evaluacion)
-- Criterios de evaluación: [criterios-evaluacion.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/criterios-evaluacion)
+
 - Guía de demo: [guia-demo.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/guia-demo)
 - Guía de instalación: [guia-instalacion.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/guia-instalacion)
 - Dataset: [dataset.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/dataset)
-- Estructura de repositorio: [estructura-repositorio.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/estructura-repositorio)
+
 - Entrega: [entrega.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/entrega)
 - Preguntas frecuentes: [faq.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/faq)
 - Recursos: [recursos.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/recursos)

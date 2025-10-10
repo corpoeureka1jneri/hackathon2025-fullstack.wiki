@@ -8,7 +8,6 @@ Contenido
 
 - Objetivos de la API
 - Endpoints REST sugeridos
-- Alternativa GraphQL (conceptual)
 - Contratos de entrada y salida (descriptivos)
 - Casos de uso típicos
 - Seguridad y manejo de errores
@@ -33,31 +32,8 @@ Endpoints REST sugeridos
 - Recalcular clasificación o recomendación
   - Método: acción sobre un ticket existente para ejecutar nuevamente el componente de IA (por ejemplo, tras editar la descripción). Devuelve el nuevo resultado y la explicación correspondiente.
 
-Alternativa GraphQL (conceptual)
 
-- Consulta de tickets
-  - Permite solicitar campos específicos del ticket y filtrar por estado, prioridad y texto, optimizando el tamaño de respuesta.
-- Mutación para crear ticket con IA
-  - Crea un ticket y retorna los campos solicitados, incluyendo prioridad o recomendación y explicación.
-- Mutación para reclasificar
-  - Ejecuta el componente de IA sobre un ticket y devuelve los campos actualizados.
 
-Contratos de entrada y salida (descriptivos)
-
-- Entrada típica de creación de ticket
-  - Campos mínimos: título, descripción.
-  - Campos opcionales: etiquetas, asignatario deseado, estado inicial.
-- Salida típica tras creación
-  - Identificador del ticket, título, descripción, estado y prioridad.
-  - Resultado de IA: prioridad calculada o asignatario sugerido.
-  - Explicación breve: motivo o palabra clave principal, o descripción de la regla/modelo.
-  - Metadatos: marca temporal de creación y fuente del resultado de IA.
-- Consultas con filtros
-  - Parámetros de filtro conceptuales: estado, prioridad, texto de búsqueda, paginación y orden.
-  - Respuesta: lista de tickets con campos esenciales y totales para paginación.
-- Reclasificación
-  - Entrada: identificador del ticket y, opcionalmente, indicación del modo (clasificación de prioridad o recomendación).
-  - Salida: resultado actualizado de IA y explicación, con confirmación de persistencia.
 
 Casos de uso típicos
 
@@ -92,13 +68,12 @@ Navegación
 - Módulo Odoo: [modulo-odoo.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/modulo-odoo)
 - Componente IA: [componente-ia.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/componente-ia)
 - API: [api.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/api)
-- Cronograma: [cronograma.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/cronograma)
 - Evaluación: [evaluacion.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/evaluacion)
-- Criterios de evaluación: [criterios-evaluacion.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/criterios-evaluacion)
+
 - Guía de demo: [guia-demo.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/guia-demo)
 - Guía de instalación: [guia-instalacion.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/guia-instalacion)
 - Dataset: [dataset.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/dataset)
-- Estructura de repositorio: [estructura-repositorio.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/estructura-repositorio)
+
 - Entrega: [entrega.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/entrega)
 - Preguntas frecuentes: [faq.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/faq)
 - Recursos: [recursos.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/recursos)

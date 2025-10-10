@@ -21,7 +21,7 @@ Requisitos previos
 - Odoo limpio disponible en el equipo (versión reciente y estable).
 - Base de datos PostgreSQL accesible y vacía para el evento.
 - Usuario con permisos de instalación y administración en Odoo.
-- Acceso a archivos del módulo (estructura descrita en [estructura-repositorio.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/estructura-repositorio)).
+
 - Dataset mínimo conceptual definido en [dataset.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/dataset).
 
 Preparación del entorno base
@@ -32,7 +32,7 @@ Preparación del entorno base
 
 Estructura y ubicación del módulo
 
-- Asegurar que la carpeta del módulo contenga los elementos conceptuales descritos en [estructura-repositorio.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/estructura-repositorio): manifest, models, views, security, data, tests y recursos estáticos.
+- Asegurar que la carpeta del módulo contenga los elementos conceptuales descritos: manifest, models, views, security, data, tests y recursos estáticos.
 - Colocar la carpeta del módulo en un directorio que Odoo reconozca para cargar addons personalizados.
 - Verificar que los nombres de modelo, menús y vistas sean consistentes con [modulo-odoo.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/modulo-odoo).
 
@@ -45,15 +45,6 @@ Instalación y activación del módulo
 - Iniciar la instalación y esperar a que finalice sin errores.
 - Confirmar que aparezcan menús y vistas relacionadas con support.ticket.
 
-Carga del dataset mínimo
-
-- Revisar los ejemplos y campos propuestos en [dataset.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/dataset).
-- Preparar un conjunto pequeño de tickets de ejemplo que cubra:
-  - Distintas prioridades (alta, media, baja).
-  - Diferentes estados (nuevo, en_progreso, resuelto, cancelado).
-  - Casos con palabras clave relevantes para la IA.
-- Cargar los registros de forma manual desde las vistas de Odoo o mediante mecanismos de importación propios de la interfaz.
-- Verificar que los registros se muestren correctamente en las vistas de lista y formulario.
 
 Verificación funcional rápida
 
@@ -96,13 +87,13 @@ Navegación
 - Módulo Odoo: [modulo-odoo.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/modulo-odoo)
 - Componente IA: [componente-ia.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/componente-ia)
 - API: [api.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/api)
-- Cronograma: [cronograma.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/cronograma)
+
 - Evaluación: [evaluacion.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/evaluacion)
-- Criterios de evaluación: [criterios-evaluacion.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/criterios-evaluacion)
+
 - Guía de demo: [guia-demo.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/guia-demo)
 - Guía de instalación: [guia-instalacion.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/guia-instalacion)
 - Dataset: [dataset.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/dataset)
-- Estructura de repositorio: [estructura-repositorio.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/estructura-repositorio)
+
 - Entrega: [entrega.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/entrega)
 - Preguntas frecuentes: [faq.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/faq)
 - Recursos: [recursos.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/recursos)
