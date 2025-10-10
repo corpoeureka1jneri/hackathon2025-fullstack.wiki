@@ -1,19 +1,10 @@
 # Requisitos — Mínimos, opcionales y criterios de aceptación
 
-Resumen
+### Resumen
 
 Este documento establece los requisitos mínimos obligatorios, las extensiones opcionales y los criterios de aceptación para el hackathon Odoo + IA. Sirve como referencia para alinear expectativas, planificar el trabajo y verificar el cumplimiento antes de la demo y entrega.
 
-Contenido
-
-- Requisitos mínimos
-- Requisitos opcionales (suma puntos)
-- Criterios de aceptación (checklist)
-- Supuestos y restricciones
-- Trazabilidad con la evaluación
-- Navegación
-
-Requisitos mínimos
+### Requisitos mínimos
 
 - Módulo Odoo:
   - Modelo support.ticket con campos: título, descripción, estado y prioridad.
@@ -28,7 +19,7 @@ Requisitos mínimos
 - Demo funcional al final del día:
   - Presentación en vivo de 5 a 7 minutos, que muestre el flujo de extremo a extremo.
 
-Requisitos opcionales (suma puntos)
+### Requisitos opcionales (suma puntos)
 
 - Interfaz de usuario mejorada para priorización y edición rápida.
 - Filtros y búsquedas avanzadas por estado, prioridad y palabras clave.
@@ -38,7 +29,7 @@ Requisitos opcionales (suma puntos)
 - Internacionalización mínima de etiquetas y estados dentro del módulo.
 - Consideraciones de seguridad básicas en la API (validación de datos y respuestas claras de error).
 
-Criterios de aceptación (checklist)
+### Criterios de aceptación (checklist)
 
 - [ ] Módulo Odoo instalable sin errores.
 - [ ] Modelo support.ticket con los campos definidos visible en vistas de lista y formulario.
@@ -50,14 +41,14 @@ Criterios de aceptación (checklist)
 - [ ] Dataset mínimo cargado y utilizado en las pruebas.
 - [ ] Narrativa de demo preparada con tiempos y flujo claro.
 
-Supuestos y restricciones
+### Supuestos y restricciones
 
 - Se trabaja sobre un Odoo limpio con acceso a PostgreSQL.
 - La documentación de este wiki no incluye bloques de código ni comandos; describe procedimientos y criterios de forma textual.
 - Se permiten reglas heurísticas o modelos preentrenados; no se exige entrenamiento durante el evento.
 - El tiempo total para el desarrollo es limitado; priorizar cumplimiento mínimo y claridad de demo.
 
-Trazabilidad con la evaluación
+### Trazabilidad con la evaluación
 
 - Funcionalidad básica (30 pts): Requisitos mínimos del módulo Odoo y manejo de tickets.
 - Integración IA (20 pts): Componente funcionando y aplicable en flujo real.
@@ -73,7 +64,6 @@ Navegación
 - Módulo Odoo: [modulo-odoo.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/modulo-odoo)
 - Componente IA: [componente-ia.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/componente-ia)
 - API: [api.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/api)
-- Cronograma: [cronograma.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/cronograma)
 - Evaluación: [evaluacion.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/evaluacion)
 - Criterios de evaluación: [criterios-evaluacion.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/criterios-evaluacion)
 - Guía de demo: [guia-demo.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/guia-demo)
