@@ -8,15 +8,7 @@ Te lo podemos resumir de esta manera:
 
 Construir una solución que ayude a un equipo a gestionar y priorizar solicitudes internas (tickets, ideas o tareas), con integración a Odoo y un módulo de IA básico para clasificar o recomendar. El objetivo es entregar una demo funcional al final del día, con enfoque en claridad, calidad técnica y valor práctico.
 
-Contenido
-
-- Índice
-- Cómo empezar
-- Requisitos mínimos
-- Evaluación
-- Navegación
-
-Índice
+### Índice
 
 - Reto: [reto.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/reto)
 - Requisitos: [requisitos.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/requisitos)
@@ -36,9 +28,9 @@ Contenido
 
 Cómo empezar
 
-1. Lee el [reto.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/reto) para entender objetivos y alcance.
+1. Lee el [reto.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/reto) para entender objetivos y alcance.
 1.a REVISA [recursos](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/recursos) PARA TENER LA LLAVE DE OPENAI A USAR.
-2. Revisa los [requisitos.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/requisitos) y confirma los criterios de aceptación.
+2. Revisa los [requisitos.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/requisitos) y confirma los criterios de aceptación.
 3. Prepara tu entorno siguiendo la [guia-instalacion.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/guia-instalacion).
 4. Importa o genera el dataset de ejemplo descrito en [dataset.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/dataset).
 5. Diseña la estructura del módulo conforme a [modulo-odoo.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/modulo-odoo).
