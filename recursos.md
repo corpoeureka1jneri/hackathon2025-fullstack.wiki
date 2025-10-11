@@ -13,8 +13,6 @@ Acá te añadire varios recursos para el uso:
 ### DOCUMENTACION OPENAI
 - https://platform.openai.com/docs/overview
 
-### LLAVE OPENAI
-
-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
+https://docs.google.com/document/d/1JjHbVDbQSYrTqrWaApEicCx72E9bOqfmLBhdQKVOSoU/edit?usp=sharing
 
 
