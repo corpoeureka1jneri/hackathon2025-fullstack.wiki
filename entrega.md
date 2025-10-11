@@ -40,8 +40,7 @@ Formato y estructura esperada
 - Organización clara por carpetas: módulo, IA, dataset y documentación asociada.
 - Nombres consistentes con lo descrito [modulo-odoo.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/modulo-odoo).
 - Archivo de notas de entrega (descriptivo) que apunte a:
-  - Cómo instalar conceptualmente el módulo (referir a [guia-instalacion.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/guia-instalacion)).
-  - Cómo ejecutar la demo (referir a [guia-demo.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/guia-demo)).
+
   - Qué casos del [dataset.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/dataset) se utilizaron.
 
 Criterios de verificación previa
@@ -91,9 +90,6 @@ Navegación
 - API: [api.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/api)
 
 - Evaluación: [evaluacion.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/evaluacion)
-
-- Guía de demo: [guia-demo.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/guia-demo)
-- Guía de instalación: [guia-instalacion.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/guia-instalacion)
 - Dataset: [dataset.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/dataset)
 
 - Entrega: [entrega.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/entrega)

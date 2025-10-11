@@ -11,7 +11,6 @@ Contenido
 - Componente de IA
 - Dataset mínimo
 - API (opcional)
-- Cronograma y demo
 - Calidad y evaluación
 - Problemas comunes
 - Navegación
@@ -22,8 +21,6 @@ Instalación y entorno
   - Una versión reciente y estable. No se exige una específica, pero debe ser consistente con la demo.
 - ¿Se puede trabajar con una base de datos existente?
   - Se recomienda una base nueva, dedicada al evento, para evitar conflictos.
-- ¿Dónde están los pasos de instalación?
-  - En la [guia-instalacion.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/guia-instalacion), con indicaciones conceptuales y sin comandos.
 - ¿Necesito acceso a internet para la IA?
   - Solo si tu enfoque de IA depende de recursos externos. Considera un modo degradado o reglas locales.
 
@@ -57,12 +54,7 @@ API (opcional)
 - ¿Es obligatorio exponer API?
   - No. Suma puntos. Puedes seguir los contratos conceptuales descritos en [api.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/api).
 
-Cronograma y demo
 
-- ¿Cómo está organizado el tiempo?
-  - Ver [cronograma.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/cronograma): desarrollo, preparación y franja de demo y pitch.
-- ¿Cuánto dura la demo?
-  - Entre 5 y 7 minutos. Usa la estructura de [guia-demo.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/guia-demo).
 
 Calidad y evaluación
 
@@ -74,7 +66,7 @@ Calidad y evaluación
 Problemas comunes
 
 - El módulo no aparece en Apps
-  - Actualiza la lista de aplicaciones y verifica estructura y metadatos del módulo, ver [modulo-odoo.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/modulo-odoo) y [guia-instalacion.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/guia-instalacion).
+  - Actualiza la lista de aplicaciones y verifica estructura y metadatos del módulo, ver [modulo-odoo.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/modulo-odoo).
 - Error al instalar
   - Revisa dependencias conceptuales, nombres coherentes de modelos y vistas y evita conflictos.
 - La IA no produce salida
@@ -94,11 +86,7 @@ Navegación
 - API: [api.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/api)
 
 - Evaluación: [evaluacion.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/evaluacion)
-
-- Guía de demo: [guia-demo.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/guia-demo)
-- Guía de instalación: [guia-instalacion.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/guia-instalacion)
 - Dataset: [dataset.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/dataset)
-
 - Entrega: [entrega.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/entrega)
 - Preguntas frecuentes: [faq.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/faq)
 - Recursos: [recursos.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/recursos)

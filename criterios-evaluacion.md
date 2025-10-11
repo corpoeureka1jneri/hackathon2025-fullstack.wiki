@@ -8,10 +8,9 @@ Contenido
 
 - Estructura de evaluación y uso del checklist
 - Funcionalidad básica (30 pts)
-- Integración IA (20 pts)
+- Integración IA (30 pts)
 - Calidad técnica (20 pts)
-- Presentación y demo (20 pts)
-- Creatividad extra (10 pts)
+- Creatividad extra (20 pts)
 - Recomendaciones para la verificación previa
 - Navegación
 
@@ -37,7 +36,7 @@ Niveles de desempeño
 - Esperado: acción/botón de cambio de estado funcional y validaciones esenciales.
 - Extra: ordenaciones útiles, búsqueda por texto y pequeños atajos de triage.
 
-Integración IA (20 pts)
+Integración IA (30 pts)
 
 Checklist
 
@@ -69,23 +68,9 @@ Niveles de desempeño
 - Esperado: coherencia entre modelo, vistas, filtros y acciones; documentación concisa.
 - Extra: consideraciones de seguridad y auditoría conceptual.
 
-Presentación y demo (20 pts)
 
-Checklist
 
-- [ ] Guion preparado con tiempo, objetivos y recorrido definidos.
-- [ ] Demo fluida en 5 a 7 minutos con narrativa clara.
-- [ ] Evidencias clave: creación, clasificación/recomendación, cambio de estado, filtros.
-- [ ] Preguntas anticipadas y respuestas concisas del equipo.
-- [ ] Uso del dataset mínimo como soporte.
-
-Niveles de desempeño
-
-- Mínimo: demo lineal con los pasos críticos sin bloqueos.
-- Esperado: narrativa clara y control de tiempos.
-- Extra: visuales de apoyo y métricas de impacto.
-
-Creatividad extra (10 pts)
+Creatividad extra (20 pts)
 
 Checklist
 
@@ -117,9 +102,6 @@ Navegación
 - API: [api.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/api)
 
 - Evaluación: [evaluacion.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/evaluacion)
-
-- Guía de demo: [guia-demo.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/guia-demo)
-- Guía de instalación: [guia-instalacion.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/guia-instalacion)
 - Dataset: [dataset.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/dataset)
 
 - Entrega: [entrega.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/entrega)

@@ -54,6 +54,6 @@ Diseñar e implementar un módulo de Odoo con un componente de IA que facilite l
 - Cumplimiento de requisitos mínimos descritos en [requisitos.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/requisitos).
 - Evidencia de integración de IA funcionando y aplicada en el flujo.
 - Calidad técnica suficiente: organización, claridad y comentarios esenciales.
-- Preparación de pitch y demo según [guia-demo.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/guia-demo).
+
 - Ponderaciones en [evaluacion.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/evaluacion).
 

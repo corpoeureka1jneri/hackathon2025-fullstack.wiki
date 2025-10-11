@@ -5,7 +5,7 @@ Hello! welcome to Hackathon-2025 Fullstack!
 Ñeri here presentando el reto de esta ocasión!
 
 Te lo podemos resumir de esta manera:
-
+ Primero, lee esta primera pagina con detenimiento, puedes encontrar info util.
 Construir una solución que ayude a un equipo a gestionar y priorizar solicitudes internas (tickets, ideas o tareas), con integración a Odoo y un módulo de IA básico para clasificar o recomendar. El objetivo es entregar una demo funcional al final del día, con enfoque en claridad, calidad técnica y valor práctico.
 
 ### Índice
@@ -17,9 +17,6 @@ Construir una solución que ayude a un equipo a gestionar y priorizar solicitude
 - API (opcional): [api.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/api)
 
 - Evaluación: [evaluacion.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/evaluacion)
-
-- Guía de demo: [guia-demo.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/guia-demo)
-- Guía de instalación: [guia-instalacion.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/guia-instalacion)
 - Dataset mínimo: [dataset.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/dataset)
 
 - Entrega: [entrega.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/entrega)
@@ -31,11 +28,10 @@ Cómo empezar
 1. Lee el [reto.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/reto) para entender objetivos y alcance.
 1.a REVISA [recursos](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/recursos) PARA TENER LA LLAVE DE OPENAI A USAR.
 2. Revisa los [requisitos.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/requisitos) y confirma los criterios de aceptación.
-3. Prepara tu entorno siguiendo la [guia-instalacion.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/guia-instalacion).
 4. Importa o genera el dataset de ejemplo descrito en [dataset.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/dataset).
 5. Diseña la estructura del módulo conforme a [modulo-odoo.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/modulo-odoo).
 6. Implementa la integración de IA según [componente-ia.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/componente-ia). Si expones API, consulta [api.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/api).
-7. prepara tu pitch con [guia-demo.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/guia-demo).
+
 8. Antes de entregar, revisa [entrega.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/entrega) y resuelve dudas en [faq.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/faq).
 
 ### Requisitos mínimos
@@ -69,11 +65,8 @@ Cómo empezar
 - Módulo Odoo: [modulo-odoo.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/modulo-odoo)
 - Componente IA: [componente-ia.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/componente-ia)
 - API: [api.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/api)
-- Cronograma: [cronograma.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/cronograma)
-- Evaluación: [evaluacion.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/evaluacion)
 
-- Guía de demo: [guia-demo.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/guia-demo)
-- Guía de instalación: [guia-instalacion.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/guia-instalacion)
+- Evaluación: [evaluacion.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/evaluacion)
 - Dataset: [dataset.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/dataset)
 
 - Entrega: [entrega.md](https://github.com/corpoeureka1jneri/hackathon2025-fullstack/wiki/entrega)
