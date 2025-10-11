@@ -15,6 +15,3 @@ Acá te añadire varios recursos para el uso:
 
 
 
-### LLAVE OPENAI
-
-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
