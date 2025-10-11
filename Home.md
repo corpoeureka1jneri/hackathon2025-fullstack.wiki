@@ -45,7 +45,7 @@ Cómo empezar
   - Recomendador simple de asignatario por palabras clave.
   - Se permiten modelos preentrenados o reglas; lo importante es integrarlo.
 - Exposición backend/API (opcional, suma puntos):
-  - Endpoint REST o GraphQL para registrar tickets y devolver clasificación automática.
+  - Endpoints para registrar tickets y devolver clasificación automática.
 
 
 Ñeri here! mira si te soy franco, no necesitas leer todo esto, pero si quieres darle mucho contexto a tu IA pues te dare contenido, pero valoramos un poco que puedas ojear rapido la informacion e ignorar informacion que pueda ser innecesaria :)
